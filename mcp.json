@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "wpsnote": {
+      "transport": "streamable_http",
+      "url": "http://127.0.0.1:18930/mcp",
+      "headers": {
+        "Authorization": "Bearer xxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "API_KEY": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "disabled": false
+    }
+  }
+}
